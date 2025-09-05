@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>BizConnect - Dashboard</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="dashboard-wrap">
+    <header class="topbar">
+      <div class="brand">BizConnect</div>
+      <div>
+        <span id="welcome-msg"></span>
+        <button class="danger" onclick="logout()">Logout</button>
+      </div>
+    </header>
+
+    <main class="main">
+      <aside class="sidebar">
+        <button id="tab-users"    onclick="showSection('users')">Users</button>
+        <button id="tab-products" onclick="showSection('products')">Products</button>
+       <button id="tab-messages" onclick="window.location.href='messages.html'">Messages</button>
+        <button id="tab-activity" onclick="showSection('activity')">Activity</button>
+      </aside>
+
+      <section class="content">
+        <div id="users" class="section hidden"></div>
+        <div id="products" class="section hidden"></div>
+        <div id="messages" class="section hidden"></div>
+        <div id="activity" class="section hidden"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

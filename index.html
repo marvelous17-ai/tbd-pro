@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>BizConnect - Login</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="container">
+    <h1>BizConnect Prototype</h1>
+
+    <div id="auth-forms">
+      <div id="login" class="card">
+        <h2>Login</h2>
+        <input type="text" id="login-username" placeholder="Username"/>
+        <input type="password" id="login-password" placeholder="Password"/>
+        <button onclick="login()">Login</button>
+      </div>
+
+      <div id="signup" class="card">
+        <h2>Signup</h2>
+        <input type="text" id="signup-username" placeholder="Username"/>
+        <input type="password" id="signup-password" placeholder="Password"/>
+        <select id="signup-role">
+          <option value="clerk">Clerk</option>
+          <option value="manager">Manager</option>
+          <option value="auditor">Auditor</option>
+          <option value="admin">Admin</option>
+          <option value="owner">Owner</option>
+        </select>
+        <button onclick="signup()">Signup</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

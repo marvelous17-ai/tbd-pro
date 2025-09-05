@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Messages</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Messages</h1>
+
+  <!-- Message Form -->
+  <form id="messageForm">
+    <textarea id="messageInput" placeholder="Type your message..." required></textarea><br>
+    <button type="submit">Send</button>
+  </form>
+
+  <hr>
+
+  <!-- Messages Table -->
+  <table border="1" width="100%">
+    <thead>
+      <tr>
+        <th>Sender</th>
+        <th>Role</th>
+        <th>Time</th>
+        <th>Message</th>
+      </tr>
+    </thead>
+    <tbody id="messagesTable">
+      <!-- Messages will appear here -->
+    </tbody>
+  </table>
+
+  <script src="messages.js"></script>
+</body>
+</html>
